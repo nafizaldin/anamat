@@ -1,3 +1,3 @@
-FROM nginx:alpine
-COPY index.html /usr/share/nginx/html/index.html
+FROM caddy:alpine
+COPY index.html /usr/share/caddy/index.html
 EXPOSE 80
